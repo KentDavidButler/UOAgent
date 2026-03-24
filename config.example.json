@@ -1,0 +1,31 @@
+{
+  "_comment": "UO Headless AI Agent — Configuration",
+
+  "login_host":     "login.uosecondage.com",
+  "login_port":     2593,
+  "account":        "YourAccountName",
+  "password":       "YourPassword",
+  "character_slot": 0,
+  "character_name": "YourCharacterName",
+
+  "_comment_encryption": "Set true only if your shard uses login-server XOR encryption",
+  "encryption":     false,
+
+  "agent_api_base":    "http://localhost:11434/v1",
+  "agent_model":       "mistral",
+  "agent_max_tokens":  256,
+  "agent_temperature": 0.15,
+
+  "decision_interval": 2.5,
+
+  "_comment_dashboard": "Web dashboard at http://localhost:8765",
+  "dashboard":      true,
+  "dashboard_host": "localhost",
+  "dashboard_port": 8765,
+
+  "_comment_console": "Interactive operator terminal (disable for headless/service mode)",
+  "console":        true,
+
+  "log_level": "INFO",
+  "log_file":  "uo_agent.log"
+}
